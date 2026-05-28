@@ -1,0 +1,28 @@
+# --- Virtual Environments (Project Specific) ---
+venv/
+.venv/
+env/
+ENV/
+
+# --- Python Compilation Artifacts ---
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# --- IDE and Editor Metadata ---
+.vscode/
+.idea/
+*.swp
+*.swo
+.cursor/
+
+# --- Operating System Artifacts ---
+.DS_Store
+Thumbs.db
+
+# --- Security & Environment Configurations (Never commit secrets!) ---
+.env
+*.pem
+*.key
